@@ -5,7 +5,7 @@ A full-stack platform to manage and track the movement of drugs from **manufactu
 ## Tech Stack
 
 - **Backend:** Node.js, Express, SQLite (better-sqlite3), JWT auth
-- **Frontend:** React 18, Vite, React Router, Tailwind CSS
+- **Frontend:** React 18, Vite, React Router, CSS
 - **Features:** QR/Barcode-ready (shipment & batch codes), batch validation, expiry tracking, shipment updates, compliance reporting (FDA/WHO-style)
 
 ## User Roles
